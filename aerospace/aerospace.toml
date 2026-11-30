@@ -39,7 +39,7 @@ on-window-detected = [
     alt-shift-k = 'move up'
     alt-shift-l = 'move right'
 
-    alt-minus = 'resize smart -50'
+    alt-shift-minus = 'resize smart -50'
     alt-shift-equal = 'resize smart +50'
 
     alt-1 = 'workspace 1'
@@ -71,6 +71,8 @@ on-window-detected = [
     alt-shift-t = 'move-node-to-workspace T'
     alt-shift-w = 'move-node-to-workspace W'
     alt-shift-z = 'move-node-to-workspace Z'
+
+    alt-f = 'fullscreen'
 
     alt-tab = 'workspace-back-and-forth'
     alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
