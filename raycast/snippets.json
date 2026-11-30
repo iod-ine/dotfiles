@@ -92,6 +92,10 @@
     "text": "SDCTECH-45682"
   },
   {
+    "name": "YQL link",
+    "text": "AsTagged(AsStruct({cursor} AS href, 'text' AS text, 'title' AS title), 'url')"
+  },
+  {
     "name": "Yandex email",
     "text": "books.booksovich@yandex.com"
   },
@@ -106,5 +110,9 @@
   {
     "name": "row dict to flash RIDE_ID",
     "text": "print(\n    \"RIDE_ID = '(\"\n    f'\"{row[\"ride_date\"]}\",'\n    f'\"{row[\"ride_time\"]}\",'\n    f'\"{row[\"log_time\"]}\",'\n    f'\"{row[\"rover\"]}\",'\n    f'{int(row[\"message_ts\"] - 6e9)},'\n    f'{int(row[\"message_ts\"] + 9e9)}'\n    \")'\",\n)"
+  },
+  {
+    "name": "sim tests",
+    "text": "ya make -tt --sdc-x86_64 sdg/robodelivery/simulator/sim_tests --test-param visualize=1"
   }
 ]
